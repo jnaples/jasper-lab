@@ -72,13 +72,14 @@ export default function Hero() {
         <div className="h-[220px] w-[350px] rounded-xl border border-slate-200 p-3 md:h-[400px] md:w-[600px]">
           <div className="relative aspect-video h-full w-full">
             <Image
-              src={garay}
+              src={fors}
               fill
               className="flex-shrink-0 rounded-lg object-cover object-top"
-              alt="KRIDO Wellness"
+              alt="Fors Legal"
             />
           </div>
         </div>
+
         <div className="h-[220px] w-[350px] rounded-xl border border-slate-200 p-3 md:h-[400px] md:w-[600px]">
           <div className="relative aspect-video h-full w-full">
             <Image
@@ -92,20 +93,10 @@ export default function Hero() {
         <div className="h-[220px] w-[350px] rounded-xl border border-slate-200 p-3 md:h-[400px] md:w-[600px]">
           <div className="relative aspect-video h-full w-full">
             <Image
-              src={fors}
+              src={garay}
               fill
               className="flex-shrink-0 rounded-lg object-cover object-top"
-              alt="Fors Legal"
-            />
-          </div>
-        </div>
-        <div className="h-[220px] w-[350px] rounded-xl border border-slate-200 p-3 md:h-[400px] md:w-[600px]">
-          <div className="relative aspect-video h-full w-full">
-            <Image
-              src={nguyen}
-              fill
-              className="flex-shrink-0 rounded-lg object-cover object-top"
-              alt="The Nguyen Law Firm"
+              alt="KRIDO Wellness"
             />
           </div>
         </div>
