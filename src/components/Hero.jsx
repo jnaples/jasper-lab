@@ -9,6 +9,7 @@ import theresa from "../../public/theresa.webp";
 import zorus from "../../public/zorus.webp";
 import flowtask from "../../public/flowtask.webp";
 import krido from "../../public/krido.webp";
+import garay from "../../public/garay.webp";
 import nguyen from "../../public/nguyen.webp";
 
 export default function Hero() {
@@ -51,6 +52,16 @@ export default function Hero() {
         <div className="h-[220px] w-[350px] rounded-xl border border-slate-200 p-3 md:h-[400px] md:w-[600px]">
           <div className="relative aspect-video h-full w-full">
             <Image
+              src={krido}
+              fill
+              className="flex-shrink-0 rounded-lg object-cover object-top"
+              alt="KRIDO Wellness"
+            />
+          </div>
+        </div>
+        <div className="h-[220px] w-[350px] rounded-xl border border-slate-200 p-3 md:h-[400px] md:w-[600px]">
+          <div className="relative aspect-video h-full w-full">
+            <Image
               src={flowtask}
               fill
               className="flex-shrink-0 rounded-lg object-cover object-top"
@@ -61,7 +72,7 @@ export default function Hero() {
         <div className="h-[220px] w-[350px] rounded-xl border border-slate-200 p-3 md:h-[400px] md:w-[600px]">
           <div className="relative aspect-video h-full w-full">
             <Image
-              src={krido}
+              src={garay}
               fill
               className="flex-shrink-0 rounded-lg object-cover object-top"
               alt="KRIDO Wellness"
